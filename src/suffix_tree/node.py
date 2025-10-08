@@ -90,5 +90,3 @@ class Node:
             return s
 
         return pretty(self)
-
-

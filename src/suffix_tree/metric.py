@@ -29,5 +29,3 @@ def node_probability_accepted(node: Node) -> float:
     d = d_parent * node_probability_observed(node)
     assert 0 <= d <= 1
     return d
-
-

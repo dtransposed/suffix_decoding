@@ -1,6 +1,7 @@
 # Suffix Tree
 
-A small project implementing a simple suffix tree structure with scoring utilities and example usage on a text corpus.
+Freestyle implementation of https://arxiv.org/pdf/2411.04975.
+Current status: `Working baseline implementation of suffix tree specification in python, as described in the paper (without distinction between global and local trees).`.
 
 ## Requirements
 - Python 3.10+

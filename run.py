@@ -20,8 +20,12 @@ def main():
     random_sequence = sequences[idx]
     tree = SuffixTree.from_sequences(sequences[:idx] + sequences[idx + 1 :])
     print(f"Created tree with {tree.num_nodes} nodes and depth {tree.max_depth}")
-    candidate = tree.generate_candidate(random_sequence, max_pattern_size=max_pattern_size)
-    print(f"Found candidate tree {candidate} with {candidate.num_nodes} nodes and depth {candidate.max_depth}")
+    candidate = tree.generate_candidate(
+        random_sequence, max_pattern_size=max_pattern_size
+    )
+    print(
+        f"Found candidate tree {candidate} with {candidate.num_nodes} nodes and depth {candidate.max_depth}"
+    )
     print(
         f"Sequence: {' '.join(random_sequence)}\nwas completed using tree:\n{' '.join(candidate.most_likely_sequence())}"
     )

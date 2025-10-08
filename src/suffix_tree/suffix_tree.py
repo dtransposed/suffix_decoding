@@ -206,5 +206,3 @@ class SuffixTree:
         assert root is not None, "No root node found in the set of nodes"
         new_root = copy.deepcopy(root).prune(unique_ids)
         return cls(new_root, max_depth=max_depth)
-
-
