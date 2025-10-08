@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suffix-tree"
+version = "0.1.0"
+description = "Simple suffix tree with scoring utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Damian" }]
+license = { text = "MIT" }
+dependencies = ["pytest", "black", "ruff"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["suffix_tree*"]
+exclude = ["test*", "data*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "C4"]
+ignore = ["E501"]
+exclude = ["data/"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["suffix_tree"]
+combine-as-imports = true
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
